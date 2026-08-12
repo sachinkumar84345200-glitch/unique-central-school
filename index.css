@@ -1,0 +1,892 @@
+```css
+/* =========================================================
+   UNIQUE CENTRAL SCHOOL
+   Modern Responsive School Website
+   ========================================================= */
+
+
+/* ================= GLOBAL RESET ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    background: #0b0f19;
+    color: #ffffff;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input,
+select {
+    font-family: inherit;
+}
+
+
+/* ================= HEADER ================= */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 18px 8%;
+
+    background: rgba(15, 23, 42, 0.92);
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    border-bottom: 1px solid #334155;
+
+    backdrop-filter: blur(12px);
+}
+
+
+/* ================= LOGO ================= */
+
+.logo {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.45rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #00f2fe;
+}
+
+
+/* ================= NAVIGATION ================= */
+
+.navbar ul {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+
+    list-style: none;
+}
+
+.navbar a {
+    position: relative;
+
+    font-size: 0.9rem;
+    font-weight: 500;
+
+    color: #e2e8f0;
+
+    transition: color 0.3s ease;
+}
+
+.navbar a:not(.btn-nav)::after {
+    content: "";
+
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+
+    width: 0;
+    height: 2px;
+
+    background: #00f2fe;
+
+    transition: width 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #00f2fe;
+}
+
+.navbar a:not(.btn-nav):hover::after {
+    width: 100%;
+}
+
+
+/* Navigation Button */
+
+.btn-nav {
+    display: inline-block;
+
+    background: #00f2fe;
+    color: #0b0f19 !important;
+
+    padding: 8px 18px;
+
+    border-radius: 20px;
+
+    font-weight: 600 !important;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.btn-nav:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 0 18px rgba(0, 242, 254, 0.35);
+}
+
+
+/* ================= HERO ================= */
+
+.hero {
+    min-height: 88vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 100px 8%;
+
+    text-align: center;
+
+    background:
+        radial-gradient(
+            circle at center,
+            #1e293b 0%,
+            #0b0f19 65%
+        );
+}
+
+.hero-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+
+/* Hero Badge */
+
+.badge {
+    display: inline-block;
+
+    background: rgba(0, 242, 254, 0.08);
+
+    color: #00f2fe;
+
+    padding: 7px 17px;
+
+    border-radius: 30px;
+
+    font-size: 0.85rem;
+
+    border: 1px solid rgba(0, 242, 254, 0.3);
+
+    margin-bottom: 20px;
+}
+
+
+/* Hero Heading */
+
+.hero h1 {
+    font-size: clamp(2.2rem, 5vw, 4rem);
+
+    line-height: 1.2;
+
+    margin-bottom: 22px;
+
+    font-family: 'Orbitron', sans-serif;
+}
+
+.hero h1 span {
+    display: block;
+
+    color: #00f2fe;
+
+    margin-top: 8px;
+}
+
+.hero p {
+    color: #94a3b8;
+
+    max-width: 680px;
+
+    margin: 0 auto 35px;
+
+    font-size: 1rem;
+}
+
+
+/* ================= BUTTONS ================= */
+
+.hero-btns {
+    display: flex;
+
+    gap: 15px;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+}
+
+.btn-primary,
+.btn-secondary {
+    display: inline-block;
+
+    padding: 12px 25px;
+
+    border-radius: 8px;
+
+    font-weight: 600;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        background 0.3s ease;
+}
+
+.btn-primary {
+    background: #00f2fe;
+
+    color: #0b0f19;
+
+    border: 1px solid #00f2fe;
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 8px 25px rgba(0, 242, 254, 0.25);
+}
+
+.btn-secondary {
+    border: 1px solid #475569;
+
+    color: #ffffff;
+
+    background: transparent;
+}
+
+.btn-secondary:hover {
+    border-color: #00f2fe;
+
+    color: #00f2fe;
+
+    transform: translateY(-3px);
+}
+
+
+/* ================= GENERAL SECTION TITLE ================= */
+
+.section-title {
+    text-align: center;
+
+    max-width: 750px;
+
+    margin: 0 auto 50px;
+}
+
+.section-title h2 {
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+
+    font-family: 'Orbitron', sans-serif;
+
+    line-height: 1.3;
+}
+
+.section-title h2 span {
+    color: #00f2fe;
+}
+
+.section-title p {
+    color: #94a3b8;
+
+    margin-top: 12px;
+
+    font-size: 0.95rem;
+}
+
+
+/* ================= ABOUT ================= */
+
+.about {
+    padding: 100px 8%;
+
+    text-align: center;
+
+    background: #0b0f19;
+}
+
+.about-text {
+    max-width: 800px;
+
+    margin: auto;
+}
+
+.about-text p {
+    color: #94a3b8;
+
+    margin-top: 15px;
+
+    font-size: 1rem;
+}
+
+
+/* ================= FACILITIES ================= */
+
+.features {
+    padding: 100px 8%;
+
+    background: #0f172a;
+}
+
+.card-container {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(230px, 1fr));
+
+    gap: 22px;
+}
+
+.card {
+    background: #1e293b;
+
+    padding: 32px 25px;
+
+    border-radius: 14px;
+
+    border: 1px solid #334155;
+
+    text-align: center;
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+
+    border-color: #00f2fe;
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.card .icon {
+    font-size: 2.6rem;
+
+    margin-bottom: 18px;
+}
+
+.card h3 {
+    font-size: 1.15rem;
+
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #94a3b8;
+
+    font-size: 0.9rem;
+}
+
+
+/* ================= ACADEMICS ================= */
+
+.academics-section {
+    padding: 100px 8%;
+
+    background: #0b0f19;
+}
+
+.academic-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(240px, 1fr));
+
+    gap: 25px;
+}
+
+.academic-card {
+    position: relative;
+
+    background: #1e293b;
+
+    padding: 32px 25px;
+
+    border-radius: 14px;
+
+    border: 1px solid #334155;
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.academic-card:hover {
+    transform: translateY(-7px);
+
+    border-color: #00f2fe;
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.academic-card .tag {
+    display: inline-block;
+
+    background: rgba(0, 242, 254, 0.08);
+
+    color: #00f2fe;
+
+    font-size: 0.72rem;
+
+    font-weight: 600;
+
+    padding: 5px 11px;
+
+    border-radius: 15px;
+
+    margin-bottom: 15px;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.5px;
+}
+
+.academic-card h3 {
+    margin-bottom: 10px;
+
+    font-size: 1.2rem;
+}
+
+.academic-card p {
+    color: #94a3b8;
+
+    font-size: 0.9rem;
+}
+
+
+/* ================= ADMISSIONS ================= */
+
+.admissions-section {
+    padding: 100px 8%;
+
+    background: #0f172a;
+}
+
+.steps-container {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(250px, 1fr));
+
+    gap: 25px;
+
+    margin-bottom: 60px;
+}
+
+.step {
+    background: rgba(30, 41, 59, 0.6);
+
+    padding: 30px 25px;
+
+    border-radius: 12px;
+
+    border-left: 4px solid #00f2fe;
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease;
+}
+
+.step:hover {
+    transform: translateY(-5px);
+
+    background: #1e293b;
+}
+
+.step-num {
+    display: block;
+
+    font-family: 'Orbitron', sans-serif;
+
+    font-size: 2rem;
+
+    font-weight: 800;
+
+    color: #00f2fe;
+
+    margin-bottom: 10px;
+}
+
+.step h3 {
+    margin-bottom: 8px;
+}
+
+.step p {
+    color: #94a3b8;
+
+    font-size: 0.9rem;
+}
+
+
+/* ================= ADMISSION FORM ================= */
+
+.admission-form-card {
+    max-width: 650px;
+
+    margin: 0 auto;
+
+    background: #1e293b;
+
+    padding: 40px;
+
+    border-radius: 16px;
+
+    border: 1px solid #334155;
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+.admission-form-card h3 {
+    text-align: center;
+
+    margin-bottom: 8px;
+
+    font-family: 'Orbitron', sans-serif;
+}
+
+.admission-form-card > p {
+    text-align: center;
+
+    color: #94a3b8;
+
+    font-size: 0.9rem;
+
+    margin-bottom: 25px;
+}
+
+.admit-form {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+}
+
+.admit-form label {
+    color: #cbd5e1;
+
+    font-size: 0.85rem;
+
+    font-weight: 500;
+
+    margin-top: 8px;
+}
+
+.admit-form input,
+.admit-form select {
+    width: 100%;
+
+    padding: 13px 15px;
+
+    background: #0b0f19;
+
+    border: 1px solid #334155;
+
+    border-radius: 8px;
+
+    color: #ffffff;
+
+    outline: none;
+
+    font-size: 0.92rem;
+
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.admit-form input::placeholder {
+    color: #64748b;
+}
+
+.admit-form input:focus,
+.admit-form select:focus {
+    border-color: #00f2fe;
+
+    box-shadow:
+        0 0 0 3px rgba(0, 242, 254, 0.08);
+}
+
+.admit-form select option {
+    background: #0b0f19;
+
+    color: #ffffff;
+}
+
+.admit-form button {
+    width: 100%;
+
+    cursor: pointer;
+
+    border: none;
+
+    margin-top: 18px;
+
+    font-size: 1rem;
+}
+
+
+/* ================= CONTACT ================= */
+
+.contact-section {
+    padding: 100px 8%;
+
+    background: #0b0f19;
+}
+
+.contact-container {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+
+    gap: 22px;
+
+    max-width: 900px;
+
+    margin: 0 auto;
+}
+
+.contact-card {
+    background: #1e293b;
+
+    padding: 30px 20px;
+
+    text-align: center;
+
+    border-radius: 14px;
+
+    border: 1px solid #334155;
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-6px);
+
+    border-color: #00f2fe;
+}
+
+.contact-card .icon {
+    font-size: 2.2rem;
+
+    margin-bottom: 12px;
+}
+
+.contact-card h3 {
+    margin-bottom: 8px;
+}
+
+.contact-card p {
+    color: #94a3b8;
+
+    font-size: 0.9rem;
+}
+
+
+/* ================= FOOTER ================= */
+
+.footer {
+    text-align: center;
+
+    padding: 35px 8%;
+
+    background: #0b0f19;
+
+    border-top: 1px solid #334155;
+
+    color: #64748b;
+
+    font-size: 0.85rem;
+}
+
+.footer .logo {
+    color: #ffffff;
+
+    margin-bottom: 12px;
+}
+
+.footer p {
+    margin-top: 5px;
+}
+
+
+/* ================= TABLET ================= */
+
+@media (max-width: 900px) {
+
+    .header {
+        padding: 16px 5%;
+    }
+
+    .navbar ul {
+        gap: 15px;
+    }
+
+    .navbar a {
+        font-size: 0.82rem;
+    }
+
+    .hero {
+        min-height: 80vh;
+
+        padding: 90px 5%;
+    }
+
+    .features,
+    .academics-section,
+    .admissions-section,
+    .about,
+    .contact-section {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 700px) {
+
+    .header {
+        flex-direction: column;
+
+        gap: 15px;
+
+        padding: 15px 5%;
+    }
+
+    .navbar {
+        width: 100%;
+    }
+
+    .navbar ul {
+        justify-content: center;
+
+        flex-wrap: wrap;
+
+        gap: 12px 16px;
+    }
+
+    .navbar a {
+        font-size: 0.78rem;
+    }
+
+    .btn-nav {
+        padding: 7px 14px;
+    }
+
+    .hero {
+        min-height: auto;
+
+        padding: 90px 5% 80px;
+    }
+
+    .hero h1 {
+        font-size: 2.1rem;
+    }
+
+    .hero p {
+        font-size: 0.9rem;
+    }
+
+    .hero-btns {
+        flex-direction: column;
+
+        align-items: center;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        width: min(280px, 100%);
+
+        text-align: center;
+    }
+
+    .section-title {
+        margin-bottom: 35px;
+    }
+
+    .section-title h2 {
+        font-size: 1.8rem;
+    }
+
+    .card,
+    .academic-card,
+    .step {
+        padding: 28px 20px;
+    }
+
+    .admission-form-card {
+        padding: 28px 20px;
+    }
+
+}
+
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 420px) {
+
+    .logo {
+        font-size: 1.15rem;
+    }
+
+    .navbar ul {
+        gap: 10px 12px;
+    }
+
+    .navbar a {
+        font-size: 0.72rem;
+    }
+
+    .hero h1 {
+        font-size: 1.75rem;
+    }
+
+    .badge {
+        font-size: 0.72rem;
+
+        padding: 6px 12px;
+    }
+
+    .section-title h2 {
+        font-size: 1.55rem;
+    }
+
+    .admission-form-card {
+        padding: 22px 16px;
+    }
+
+}
+```
